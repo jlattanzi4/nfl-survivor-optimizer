@@ -8,6 +8,15 @@ solves the first part exactly and simulates the second.
 
 ![The call view](images/demo.png)
 
+## What it found
+
+**Even the safest plan for the 2026 season had a 1 in 43 chance (2.3%) of
+lasting all 18 weeks.** That is the path with the best chance of surviving,
+solved exactly from the prices published just before week 1's first kickoff: 18
+different teams, 78% likely to get through week 1, 34% through week 5, and 14%
+through week 10. Surviving isn't a plan on its own, so the picks are ranked by
+their average share of the pot.
+
 ## How it works
 
 1. **Lines, not opinions.** Current-week win probabilities are de-vigged,
